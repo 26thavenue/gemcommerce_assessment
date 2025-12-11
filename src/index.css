@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer components{
+  .pText{
+    @apply text-[19px] font-semibold leading-[150%] tracking-[0.5px] 
+  }
+
+  .subText{
+    @apply text-[#424153] text-[16px] font-medium leading-[150%] tracking-[0.5px]  text-start
+  }
+}
